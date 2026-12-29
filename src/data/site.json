@@ -1,0 +1,242 @@
+{
+  "site": "https://joaoamarinho.github.io",
+  "name": "João Marinho",
+  "location": "Lisbon, Portugal",
+  "hero": {
+    "role": "Data engineer · ML data platforms & AI tooling",
+    "place": "Lisbon"
+  },
+  "about": {
+    "heading": [
+      "Every lap,",
+      "a little better."
+    ],
+    "paragraphs": [
+      "Data engineer with a software engineer's foundations, and the person my team asks about AI. I studied in Porto and started in production C++ for vehicles before moving into data for machine learning."
+    ],
+    "facts": [
+      {
+        "label": "Critical TechWorks · BMW Group",
+        "href": "/work/data-engineer/",
+        "external": false,
+        "open": "data-engineer"
+      },
+      {
+        "label": "AWS Certified Data Engineer",
+        "href": "https://www.credly.com/badges/3ed8fe32-6fb2-4e24-8e72-236e2249949c",
+        "external": true,
+        "open": null
+      },
+      {
+        "label": "M.Sc. Computing Eng., U. Porto",
+        "href": "/work/msc/",
+        "external": false,
+        "open": "msc"
+      },
+      {
+        "label": "PT · EN",
+        "href": null,
+        "external": false,
+        "open": null
+      }
+    ]
+  },
+  "work": {
+    "heading": "The road so far",
+    "intro": "From first internship to today. Open any stop for the details.",
+    "stops": [
+      {
+        "id": "continental",
+        "sign": "2022",
+        "now": false,
+        "when": "Mar — Jul 2022 · Porto",
+        "title": "Software Engineer Intern, ML",
+        "org": "Continental Engineering Services",
+        "summary": "Metrics and visualizations to evaluate a reinforcement-learning model for heating and cooling control.",
+        "points": [
+          "Defined performance metrics and built visualizations to evaluate a reinforcement learning model for heating and cooling control.",
+          "Proposed enhancements to the decision-tree process, resulting in the selection of the most effective model version."
+        ],
+        "stack": [
+          "Python",
+          "Reinforcement Learning"
+        ],
+        "links": [],
+        "extra": null
+      },
+      {
+        "id": "formula-student",
+        "sign": "",
+        "now": false,
+        "when": "Oct 2022 — Sep 2023 · Porto",
+        "title": "Driverless team",
+        "org": "Formula Student FEUP",
+        "summary": "Control algorithms and a simulator to test without a car. The team won the FS-AI Business Presentation.",
+        "points": [
+          "Researched and implemented autonomous vehicle control algorithms, including PID and model-predictive (MPC) controllers.",
+          "Evaluated and selected the event simulator that let the team test driverless algorithms without a physical vehicle.",
+          "Built the ROS node handling the communication protocol for vehicle motion commands.",
+          "Competed in the FS-AI class at Formula Student UK 2023 (Silverstone) as a member of the driverless team awarded 1st place in the FS-AI Business Presentation event."
+        ],
+        "stack": [
+          "C++",
+          "Python",
+          "ROS",
+          "Linux"
+        ],
+        "links": [],
+        "extra": null
+      },
+      {
+        "id": "msc",
+        "sign": "",
+        "now": false,
+        "when": "Sep 2022 — Jul 2024 · Porto",
+        "title": "M.Sc. Informatics & Computing Engineering",
+        "org": "FEUP · University of Porto",
+        "summary": "Thesis: a deep-learning model fusing optical flow and depth to estimate a vehicle's motion.",
+        "points": [
+          "Designed an end-to-end deep-learning model that fuses camera-based optical flow with depth data to estimate a vehicle's 3-DoF motion, using two ResNet backbones and intermediate feature fusion.",
+          "On the KITTI odometry benchmark, cut translational and rotational error versus the learning-based DeepVO baseline by up to 65% and 73% respectively."
+        ],
+        "stack": [
+          "Python",
+          "PyTorch",
+          "Computer Vision"
+        ],
+        "links": [
+          {
+            "label": "Read the thesis",
+            "url": "https://hdl.handle.net/10216/161044"
+          }
+        ],
+        "extra": {
+          "when": "Aug 2023 — Jan 2024 · Gothenburg",
+          "title": "Erasmus+ exchange semester",
+          "org": "Chalmers University of Technology · Sweden",
+          "text": "Computer science and management, as part of the master's programme.",
+          "line": "Incl. Erasmus+ semester · Chalmers, Sweden"
+        }
+      },
+      {
+        "id": "motion-planning",
+        "sign": "2024",
+        "now": false,
+        "when": "Dec 2024 — Sep 2025 · Lisbon",
+        "title": "Software Engineer, Motion Planning",
+        "org": "Critical TechWorks · BMW Group",
+        "summary": "Production C++ features and tests for vehicle trajectory planning.",
+        "points": [
+          "Developed production C++ features for vehicle trajectory planning, including controls for how the planner accounts for objects.",
+          "Wrote unit, end-to-end, and acceptance tests for vehicle trajectory planning, covering individual components and how they worked together.",
+          "Worked in a Scrum team, taking motion-planning stories from implementation through code review to integration."
+        ],
+        "stack": [
+          "C++",
+          "GoogleTest",
+          "Scrum"
+        ],
+        "links": [],
+        "extra": null
+      },
+      {
+        "id": "data-engineer",
+        "sign": "Now",
+        "now": true,
+        "when": "Oct 2025 — now · Lisbon",
+        "title": "Data Engineer, ML Data Platform",
+        "org": "Critical TechWorks · BMW Group",
+        "summary": "A shared data catalog, memory-efficient pipelines, versioned ML data releases and AI tooling for developers.",
+        "points": [
+          "Built a shared data catalog, giving data scientists a single place to find, query, and curate datasets for model training.",
+          "Made data preparation more memory-efficient so production pipelines could reliably handle large ML datasets.",
+          "Managed versioned releases of ML training data, consolidating pipeline outputs, removing duplicates, and strengthening completeness checks.",
+          "Built a GitHub Copilot CLI plugin that bundles AI agents, reusable workflows, and repository-specific instructions. Led onboarding sessions for developers across teams."
+        ],
+        "stack": [
+          "Python",
+          "AWS S3",
+          "Amazon Athena",
+          "Apache Iceberg",
+          "DuckDB",
+          "Polars",
+          "Argo Workflows"
+        ],
+        "links": [],
+        "extra": null
+      }
+    ]
+  },
+  "beyond": {
+    "heading": [
+      "Where my",
+      "head clears."
+    ],
+    "text": "Hybrid racing, triathlon, running. I like ending a session tired, knowing I earned it. On race day I give it everything; the rest of the year is about showing up.",
+    "events": [
+      {
+        "name": "HYROX Lisbon",
+        "sport": "Hybrid",
+        "year": "2026",
+        "time": "1:06:00",
+        "result": [
+          "4th",
+          "AG 16–24"
+        ],
+        "url": "https://hybridracedata.com/events/lisbon-2026/men-open"
+      },
+      {
+        "name": "Hybrid Day Aveiro",
+        "sport": "Hybrid",
+        "year": "2026",
+        "time": "1:03:39",
+        "result": [
+          "3rd",
+          "Singles"
+        ],
+        "url": "https://my.raceresult.com/381322/results"
+      },
+      {
+        "name": "IRONMAN 70.3 Cascais",
+        "sport": "Triathlon",
+        "year": "2025",
+        "time": "5:08:49",
+        "result": [
+          "Swim 31:41",
+          "Bike 2:51:30",
+          "Run 1:37:53"
+        ],
+        "url": "https://www.tritimes.org/race/im703-cascais-2025"
+      },
+      {
+        "name": "Marathon de la Liberté",
+        "sport": "Marathon",
+        "year": "2025",
+        "time": "3:29:26",
+        "result": [
+          "4:58 /km avg"
+        ],
+        "url": "https://thepostrace.com/blog/resultats-marathon-liberte-caen-2025/"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Next stretch?",
+    "text": "Happy to talk data platforms, pipelines and AI tooling.",
+    "email": "joao.andre.marinho@gmail.com",
+    "bib": {
+      "left": "Lisbon · PT",
+      "right": "Data eng."
+    },
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/joaoamarinho/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/JoaoAMarinho"
+      }
+    ]
+  }
+}

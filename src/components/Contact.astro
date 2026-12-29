@@ -1,0 +1,19 @@
+---
+import site from "../data/site.json";
+const { name, contact } = site;
+---
+<section class="finish" id="contact" aria-labelledby="contact-title">
+  <span class="kicker meta">Contact</span>
+  <h2 class="display" id="contact-title">{contact.heading}</h2>
+  <p>{contact.text}</p>
+  <div class="bib">
+    <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
+    <div class="band meta"><span>{contact.bib.left}</span><b aria-hidden="true"></b><span>{contact.bib.right}</span></div>
+    <div class="num display">{name}</div>
+    <a class="mail" href={`mailto:${contact.email}`}>{contact.email}</a>
+    <div class="strip meta">
+      {contact.links.map((l) => <a href={l.url} target="_blank" rel="noopener">{l.label}</a>)}
+      <a href="/resume.pdf" download>Resume PDF <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>

@@ -1,37 +1,25 @@
-# Personal Portfolio Website
+# joaoamarinho.github.io
 
-This project serves as a digital portfolio to highlight my skills, interests, projects, and resume.
+Source of [joaoamarinho.github.io](https://joaoamarinho.github.io), João Marinho's portfolio site.
 
-The site is hosted through [GitHub pages](https://pages.github.com)
-and built with [Astro](https://astro.build).
+Static [Astro](https://astro.build) 7 site with no client framework. Fonts (Archivo, Martian
+Mono) are self-hosted from Fontsource packages.
 
+## Develop
 
-## Tech Stack
+Needs Node >= 22.23.4.
 
-The project uses [pnpm](https://pnpm.io/), a fast and efficient Node package manager, together with the following technologies:
+```sh
+npm ci
+npm run dev       # http://localhost:4321
+npm run build     # static output in dist/
+npm run preview
+```
 
-- [Astro](https://astro.build)
-- [unocss](https://unocss.dev/)
-- [motion](https://motion.dev/)
+`src/data/site.json` and `public/resume.pdf` are generated from a separate source repository
+and replaced on every publish, so edit the source rather than these files.
 
-## Commands
+## Deploy
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                      | Action                                           |
-| :--------------------------- | :----------------------------------------------- |
-| `pnpm install`               | Installs dependencies                            |
-| `pnpm run dev`               | Starts local dev server at `localhost:4321`      |
-| `pnpm run build`             | Build your production site to `./dist/`          |
-| `pnpm run preview`           | Preview your build locally, before deploying     |
-| `pnpm run astro --help`      | Get help using the Astro CLI                     |
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-Feel free to reach out if you have any questions or suggestions!
-
-> [JoaoAMarinho](mailto:joao.andre.marinho@gmail.com)
+Every push to `main` builds the site and deploys it to GitHub Pages
+(`.github/workflows/deploy.yml`).

@@ -1,0 +1,25 @@
+---
+import site from "../data/site.json";
+const { beyond } = site;
+---
+<section class="beyond" id="beyond" aria-labelledby="beyond-title">
+  <div class="reveal">
+    <span class="kicker meta">Beyond work</span>
+    <h2 class="display" id="beyond-title">{beyond.heading.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h2>
+  </div>
+  <div class="reveal">
+    <p>{beyond.text}</p>
+    <ul class="events">
+      {beyond.events.map((e) => (
+        <li>
+          <a href={e.url} target="_blank" rel="noopener">
+            <span class="name">{e.name}</span>
+            <span class="time">{e.time}</span>
+            <span class="meta">{e.sport} · {e.year} <span aria-hidden="true">↗</span></span>
+            {e.result.length > 0 && <span class="meta result">{e.result.map((part, i) => <>{i > 0 && " "}<span>{part}</span></>)}</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

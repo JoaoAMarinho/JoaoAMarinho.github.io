@@ -1,0 +1,47 @@
+---
+import site from "../data/site.json";
+const { about, work } = site;
+---
+<section class="route" id="work" aria-labelledby="work-title">
+  <div class="head reveal">
+    <span class="kicker meta">Work</span>
+    <h2 class="display" id="work-title">{work.heading}</h2>
+    <p>{work.intro}</p>
+  </div>
+  <div class="stops" id="stops">
+    <div class="stop" id="about">
+      <span class="sign display start" aria-hidden="true">Start</span>
+      <div class="card about-card">
+        <span class="kicker meta">About</span>
+        <h2 class="display">{about.heading.map((line, i) => <>{i > 0 && <br />}{line}</>)}</h2>
+        {about.paragraphs.map((p) => <p>{p}</p>)}
+        <div class="facts meta">
+          {about.facts.map((f) =>
+            f.href ? (
+              f.external ? (
+                <a href={f.href} target="_blank" rel="noopener">{f.label} <span aria-hidden="true">↗</span></a>
+              ) : (
+                <a href={f.href} data-open={f.open}>{f.label}</a>
+              )
+            ) : (
+              <span>{f.label}</span>
+            )
+          )}
+        </div>
+      </div>
+    </div>
+    {work.stops.map((s) => (
+      <div class:list={["stop", { now: s.now }]}>
+        <span class:list={["sign display", { dot: !s.sign }]} aria-hidden="true">{s.sign}</span>
+        <article class="card" data-id={s.id} id={s.id}>
+          <span class="meta when">{s.when}</span>
+          <h3><a class="card-link" href={`/work/${s.id}/`} data-open={s.id}>{s.title}</a></h3>
+          <span class="meta org">{s.org}</span>
+          <p>{s.summary}</p>
+          {s.extra && <span class="sub-line meta">{s.extra.line}</span>}
+          <span class="more meta" aria-hidden="true"><span>Details</span><b>→</b></span>
+        </article>
+      </div>
+    ))}
+  </div>
+</section>

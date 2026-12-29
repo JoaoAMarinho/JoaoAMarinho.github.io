@@ -1,0 +1,27 @@
+---
+import type site from "../data/site.json";
+
+type Stop = (typeof site)["work"]["stops"][number];
+interface Props {
+  stop: Stop;
+  as?: "h1" | "h2";
+}
+const { stop, as: Heading = "h2" } = Astro.props;
+---
+<Heading class="display" tabindex="-1">{stop.title}</Heading>
+<span class="meta org">{stop.org}</span>
+<ul>{stop.points.map((p) => <li>{p}</li>)}</ul>
+{stop.extra && (
+  <div class="extra">
+    <span class="meta">{stop.extra.when}</span>
+    <h3 class="display">{stop.extra.title}</h3>
+    <span class="meta org">{stop.extra.org}</span>
+    <p>{stop.extra.text}</p>
+  </div>
+)}
+{stop.stack.length > 0 && <div class="stack meta" aria-label="Stack">{stop.stack.map((s) => <span>{s}</span>)}</div>}
+{stop.links.length > 0 && (
+  <div class="links meta">
+    {stop.links.map((l) => <a href={l.url} target="_blank" rel="noopener">{l.label} <span aria-hidden="true">↗</span></a>)}
+  </div>
+)}

@@ -1,0 +1,18 @@
+---
+interface Props {
+  home?: boolean;
+}
+const { home = false } = Astro.props;
+const at = (hash: string) => (home ? hash : `/${hash}`);
+---
+<a class="skip meta" href="#main">Skip to content</a>
+<header class="bar" id="bar">
+  <a class="mark display" href={home ? "#" : "/"} aria-label="João Marinho, back to top">JM</a>
+  {home && <div class="odo meta" id="odo" aria-hidden="true"><b id="km">0.0</b> km<span class="long"> so far</span></div>}
+  <nav class="meta" id="nav" aria-label="Main">
+    <a href={at("#work")}>Work</a>
+    <a href={at("#beyond")}>Beyond work</a>
+    <a class="cv" href="/resume.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+    <a class="contact" href={at("#contact")}>Contact</a>
+  </nav>
+</header>
