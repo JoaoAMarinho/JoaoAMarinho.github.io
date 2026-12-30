@@ -71,7 +71,7 @@
         "when": "Oct 2022 — Sep 2023 · Porto",
         "title": "Driverless team",
         "org": "Formula Student FEUP",
-        "summary": "Control algorithms and a simulator to test without a car. The team won the FS-AI Business Presentation.",
+        "summary": "Control algorithms and a simulator to test without a car. The team won FS-AI Business Presentation at Formula Student UK.",
         "points": [
           "Researched and implemented autonomous vehicle control algorithms, including PID and model-predictive (MPC) controllers.",
           "Evaluated and selected the event simulator that let the team test driverless algorithms without a physical vehicle.",
